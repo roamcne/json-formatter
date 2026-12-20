@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "JSON Formatter",
+  "version": "1.1.1",
+  "description": "Read web JSON responses with syntax colors, folding, a raw view, and exact full-document copy.",
+  "minimum_chrome_version": "120",
+  "icons": {
+    "16": "icons/16.png",
+    "32": "icons/32.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["http://*/*", "https://*/*"],
+      "all_frames": false,
+      "run_at": "document_idle",
+      "css": ["viewer.css"],
+      "js": ["viewer.js"]
+    }
+  ]
+}
