@@ -1,0 +1,1 @@
+Make JSON responses opened in a Chrome tab easier to read and copy by formatting the original text locally, with folding and a raw view.

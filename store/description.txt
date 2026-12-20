@@ -1,0 +1,16 @@
+Open a JSON response in a Chrome tab to see its structure immediately. JSON Formatter checks the document type and reads JSON text locally in that tab. It never sends your responses to a separate service.
+
+Read a response
+• Follow nested data with two-space indentation, line numbers and color-coded values.
+• Fold an object or array to see its size. Expand one section at a time or use Expand all.
+• Switch between Formatted and Raw without losing your place in either view.
+• Use Chrome’s Find command after expanding the sections you want to search.
+• Light and dark themes follow your system setting.
+
+Copy the whole document
+Copy includes folded sections. In Formatted, it copies indented JSON. In Raw, it copies the original text as displayed by Chrome. Key order, duplicate keys, escape sequences and number spellings are preserved, including large integers such as 9007199254740993.
+
+Site access and privacy
+An API can return JSON at any web address. The extension runs on HTTP and HTTPS tabs to check the response type. It reads the body only for JSON documents, not ordinary web pages or embedded frames. It writes to the clipboard only when you click Copy. It does not read your clipboard, track usage or store a response history.
+
+Works with application/json and media types ending in +json. Invalid JSON and responses that exceed the viewer’s size or nesting limits stay in Chrome’s original view. Local files and JSON served as plain text are outside its scope.

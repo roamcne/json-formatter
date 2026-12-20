@@ -1,0 +1,6 @@
+No account, payment or credentials are needed.
+1. Allow site access for the test URL. Open https://jsonplaceholder.typicode.com/users/1 directly in a new Chrome tab. There is no toolbar popup.
+2. Check that Formatted shows a highlighted object with line numbers. Collapse address, then click Copy. Paste into a local editor and confirm the folded address is included.
+3. Switch to Raw. Copy again and check the original text. Return to Formatted and confirm address is still folded.
+4. Try Collapse all and Expand all. Change the system theme to check the light and dark views.
+5. Visit https://jsonplaceholder.typicode.com/ and confirm the HTML page is unchanged.

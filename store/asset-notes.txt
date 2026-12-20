@@ -1,0 +1,11 @@
+01-formatted.png
+A JSON document in light mode shows nested author details, an array of tags and the exact integer 9007199254740993.
+
+02-dark-mode.png
+Dark mode shows weather readings, including a negative zero and a number written in scientific notation.
+
+03-folding.png
+The first and third books are folded. The second book is open, and collapsed sections show their key counts.
+
+04-raw.png
+Raw view shows a train timetable in its original spacing with the Copy button available.

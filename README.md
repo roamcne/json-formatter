@@ -64,6 +64,7 @@ npm run build
 | `npm test` | Vitest로 JSON 처리와 jsdom 화면 테스트를 한 번 실행합니다. |
 | `npm run test:watch` | 코드를 수정할 때 관련 테스트를 반복합니다. |
 | `npm run build` | 타입 검사를 통과하면 배포용 파일을 생성합니다. |
+| `npm run package` | 테스트, 타입 검사와 빌드 후 스토어용 ZIP을 `release/`에 생성합니다. |
 
 ### 어디를 수정할까요?
 
@@ -78,6 +79,13 @@ npm run build
 | `tests/` | 포맷팅, 잘못된 입력, 큰 정수, 접기, 스크롤 위치와 복사 동작을 검사합니다. |
 | `vite.config.ts` | Chrome용 콘텐츠 스크립트와 CSS의 출력 형식과 파일 이름을 정합니다. |
 
-Vite가 앱 코드와 `jsonc-parser`를 `dist/viewer.js`에 묶고, `public/` 안의 파일을 `dist/`로 복사합니다. 확장 설정은 `public/manifest.json`에서 수정하세요. 빌드할 때마다 `dist/` 안의 파일은 다시 생성됩니다. 배포할 때는 `dist/` 안의 파일을 압축합니다.
+Vite가 앱 코드와 `jsonc-parser`를 `dist/viewer.js`에 묶고, `public/` 안의 파일을 `dist/`로 복사합니다. 확장 설정은 `public/manifest.json`에서 수정하세요. 빌드할 때마다 `dist/` 안의 파일은 다시 생성됩니다.
+
+## Chrome 웹 스토어 배포 준비
+
+1. `package.json`, `package-lock.json`의 루트 패키지와 `public/manifest.json`에서 버전을 맞춥니다.
+2. `npm run package`를 실행합니다. `scripts/package.mjs`는 매니페스트와 참조 파일, 라이선스만 `release/json-formatter-<버전>.zip`에 담습니다.
+3. ZIP을 빈 폴더에 풀어 별도 Chrome 프로필에서 [테스트 절차](store/test-instructions.txt)를 확인합니다.
+4. [등록 자료](store/README.md)의 영문 문구, 이미지, 개인정보처리방침을 검토합니다. 스토어에는 위 명령이 만든 ZIP을 올립니다. 이 명령은 업로드하거나 심사를 요청하지 않습니다.
 
 [스캐너 라이선스](public/jsonc-parser.LICENSE.md) · [용어집](GLOSSARY.md) · [원문 보존 결정](docs/adr/0001-preserve-json-text.md) · [자동 실행 범위 결정](docs/adr/0002-web-json-only.md)

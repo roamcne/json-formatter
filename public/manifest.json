@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
   "name": "JSON Formatter",
-  "version": "1.1.1",
-  "description": "Read web JSON responses with syntax colors, folding, a raw view, and exact full-document copy.",
+  "version": "1.1.2",
+  "description": "Format JSON responses locally in your tab. Fold nested data, view raw text, and copy with large numbers and key order intact.",
   "minimum_chrome_version": "120",
   "icons": {
     "16": "icons/16.png",
