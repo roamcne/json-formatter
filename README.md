@@ -2,7 +2,7 @@
 
 Open a JSON endpoint in Chrome and explore the response in the same tab. Fold nested objects, compare the formatted text with the original, and copy the full document. Everything runs locally.
 
-[Install from source](#install-from-source) · [Privacy policy](https://roamcne.github.io/json-formatter/privacy.html) · [Report an issue](https://github.com/roamcne/json-formatter/issues) · [MIT license](LICENSE)
+[Install from source](#install-from-source) · [Privacy policy](https://roamcne.github.io/json-formatter/privacy.html) · [MIT license](LICENSE)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/preview-dark.png">
@@ -67,7 +67,7 @@ The extension uses Manifest V3, vanilla TypeScript, Vite and Vitest. Edit [the m
 
 [format.ts](src/format.ts) validates the input and builds the lines and fold ranges. [viewer.ts](src/viewer.ts) renders the tree and handles navigation and copying. [viewer.css](src/viewer.css) defines the light and dark themes.
 
-Before submitting an update, follow the [store checklist](store/README.md) and [manual checks](store/test-instructions.txt). When reporting a bug, share a small synthetic example and your Chrome version. Keep credentials, private URLs and real API responses out of public issues.
+Before submitting an update, follow the [store checklist](store/README.md) and [manual checks](store/test-instructions.txt).
 
 ## License
 
