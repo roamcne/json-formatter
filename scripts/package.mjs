@@ -7,16 +7,17 @@ if (manifest.version !== pkg.version) {
   throw new Error("Match the versions in package.json and public/manifest.json before packaging.");
 }
 
-// Ship only the static assets and script bundles used by this extension.
+// Ship only the extension's runtime files and license notices.
 const paths = [
   "manifest.json",
+  "LICENSE",
   "jsonc-parser.LICENSE.md",
   ...Object.values(manifest.icons),
   ...manifest.content_scripts.flatMap(({ js, css }) => [...js, ...css]),
 ];
 const files = Object.create(null);
 for (const path of paths) {
-  if (!/^(?:icons\/\d+\.png|manifest\.json|viewer\.(js|css)|jsonc-parser\.LICENSE\.md)$/.test(path)) {
+  if (!/^(?:icons\/\d+\.png|manifest\.json|viewer\.(js|css)|LICENSE|jsonc-parser\.LICENSE\.md)$/.test(path)) {
     throw new Error("Unexpected extension asset: " + path);
   }
   files[path] = readFileSync("dist/" + path);

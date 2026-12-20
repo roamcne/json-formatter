@@ -2,6 +2,7 @@
   "name": "json-formatter",
   "version": "1.1.2",
   "private": true,
+  "license": "MIT",
   "type": "module",
   "description": "A read-only Chrome JSON viewer built with Vanilla TypeScript.",
   "engines": {

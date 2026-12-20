@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="How the JSON Formatter Chrome extension handles JSON responses and clipboard data.">
+  <title>JSON Formatter · Privacy Policy</title>
+  <link rel="canonical" href="https://roamcne.github.io/json-formatter/privacy.html">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22128%22%20height%3D%22128%22%20viewBox%3D%220%200%20128%20128%22%20aria-hidden%3D%22true%22%3E%0A%20%20%3Crect%20x%3D%222%22%20y%3D%222%22%20width%3D%22124%22%20height%3D%22124%22%20rx%3D%2236%22%20fill%3D%22%23FFFEFA%22%20stroke%3D%22%23B6BDBA%22%20stroke-width%3D%223%22%2F%3E%0A%20%20%3Cpath%20fill%3D%22none%22%20stroke%3D%22%231B2025%22%20stroke-width%3D%2213%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20d%3D%22M46%2027C22%2027%2043%2056%2020%2064C43%2072%2022%20101%2046%20101M82%2027C106%2027%2085%2056%20108%2064C85%2072%20106%20101%2082%20101%22%2F%3E%0A%20%20%3Ccircle%20cx%3D%2264%22%20cy%3D%2264%22%20r%3D%2213%22%20fill%3D%22%23FA4934%22%2F%3E%0A%3C%2Fsvg%3E">
+  <style>
+  :root {color-scheme:light dark;--bg:#fffefa;--ink:#1b2025;--text:#3c494e;--muted:#576568;--line:#d9ddda;--accent:#fa4934}
+  @media(prefers-color-scheme:dark){:root{--bg:#191a1b;--ink:#f5f5f1;--text:#d4dcde;--muted:#aeb9bc;--line:#3e4445}}
+  *{box-sizing:border-box}
+  body{margin:0;color:var(--text);background:var(--bg);font:17px/1.65 system-ui,-apple-system,sans-serif;-webkit-font-smoothing:antialiased}
+  header,main,footer{width:min(700px,90%);margin:auto}
+  header{padding:30px 0;display:flex;align-items:center;gap:11px;border-bottom:1px solid var(--line);font-size:20px;color:var(--ink);font-weight:700;letter-spacing:-.6px}
+  svg{width:38px;height:38px}
+  h1,h2{margin:0;color:var(--ink);line-height:1.2;text-wrap:balance}
+  h1{font-size:clamp(36px,6vw,58px);letter-spacing:-.054em;margin:46px 0 8px}
+  time,footer{font-size:14px;color:var(--muted)}
+  a{color:var(--ink);text-underline-offset:.18em}
+  a:hover,a:focus-visible{text-decoration-color:var(--accent);text-decoration-thickness:2px}
+  p{margin:11px 0 0}
+  .lead{font-size:clamp(18px,2.5vw,21px);color:var(--ink);margin:32px 0 40px;line-height:1.55;letter-spacing:-.018em;padding-left:20px;border-left:3px solid var(--accent)}
+  h2{font-size:23px;letter-spacing:-.035em;margin-top:36px}
+  footer{margin-top:46px;padding:24px 0 48px;border-top:1px solid var(--line)}
+  @media print{h2{break-after:avoid}body{font-size:12pt}}
+  </style>
+</head>
+<body>
+<header><svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" aria-hidden="true">
+  <rect x="2" y="2" width="124" height="124" rx="36" fill="#FFFEFA" stroke="#B6BDBA" stroke-width="3"/>
+  <path fill="none" stroke="#1B2025" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" d="M46 27C22 27 43 56 20 64C43 72 22 101 46 101M82 27C106 27 85 56 108 64C85 72 106 101 82 101"/>
+  <circle cx="64" cy="64" r="13" fill="#FA4934"/>
+</svg>JSON Formatter</header>
+<main>
+  <h1>Privacy Policy</h1>
+  <time datetime="2026-12-20">Last updated December 20, 2026</time>
+  <p class="lead">JSON Formatter reads JSON responses in the Chrome tab you open. The extension processes the response on your device. It does not send the response, your URLs or browsing activity to the developer or to third parties.</p>
+  <h2>What the extension reads</h2>
+  <p>When you open a top-level HTTP or HTTPS page, the extension checks the document’s content type. It reads the response text only when the document is marked as JSON (application/json or a type ending in +json). The text may include sensitive data if the endpoint you visit returns it.</p>
+  <p>This access works across sites because an API can return JSON at any web address. The extension does not examine background requests, read the contents of ordinary HTML pages or run inside embedded frames. It does not request the JSON a second time.</p>
+  <h2>How the data is used</h2>
+  <p>The extension uses the text to check JSON syntax, display a formatted or raw view, and let you fold or expand sections. It keeps the text and view state in the page while that document is loaded. It writes no response history, cookies, analytics or profiles to extension storage.</p>
+  <h2>When you copy</h2>
+  <p>If you click Copy, the extension writes the complete JSON in the selected format to your system clipboard, including collapsed sections. It does not read your clipboard. Your device may keep or sync clipboard contents after you close a tab. Clear the clipboard or its history separately if needed.</p>
+  <h2>Sharing and retention</h2>
+  <p>The extension has no backend, advertising or tracking. The developer does not receive, store, sell or share your response data. The website you visit and Chrome handle the original request independently of this extension. Their normal data practices still apply.</p>
+  <h2>Your choices</h2>
+  <p>You can restrict site access, disable JSON Formatter or remove it in Chrome’s Extensions settings. Reload open tabs after changing access. Closing a tab ends the viewer session. You do not need an account to use the extension.</p>
+  <h2>Limited Use</h2>
+  <p>JSON Formatter uses information obtained through Google APIs only for its visible JSON viewing features and complies with the Chrome Web Store User Data Policy, including its Limited Use requirements.</p>
+  <h2>Questions and changes</h2>
+  <p>For general questions, open a <a href="https://github.com/roamcne/json-formatter/issues">public GitHub issue</a>. For private inquiries, use the developer contact email when available on the Chrome Web Store listing. Please leave credentials, private URLs and sensitive JSON out of messages. We will update this page if the extension’s data practices change.</p>
+</main>
+<footer>JSON Formatter · <a href="https://github.com/roamcne/json-formatter">View the source on GitHub</a></footer>
+</body>
+</html>
